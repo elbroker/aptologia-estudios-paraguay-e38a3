@@ -1,4 +1,4 @@
-# Estudios de vivienda: Paraguay (1458 estudios abiertos de Aptología)
+# Estudios de vivienda: Paraguay (1459 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/
 
@@ -115,6 +115,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Asunción (Paraguay) según el número de baños: el m² va de ₲ 44.737 (3 baños o más) a ₲ 88.889 (1 baño) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/precio-por-banos-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/precio-por-banos-alquiler-asuncion-paraguay> |
 | [Alquiler en Asunción (Paraguay) semana a semana: la mediana subió 0,0 % desde el 29 de octubre (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/serie-semanal-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/serie-semanal-alquiler-asuncion-paraguay> |
 | [Alquiler en Asunción (Paraguay): Loma Pytá es el barrio más barato (₲ 3.500.000) y Bernardino Caballero el más caro (₲ 22.216.753) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/barrios-mas-baratos-y-caros-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-asuncion-paraguay> |
+| [Alquiler en Asunción (Paraguay): con ascensor el m² cuesta 7,4 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/prima-ascensor-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/prima-ascensor-alquiler-asuncion-paraguay> |
 | [Alquiler en Asunción (Paraguay): con balcón el m² cuesta 4,4 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/prima-balcon-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/prima-balcon-alquiler-asuncion-paraguay> |
 | [Alquiler en Asunción (Paraguay): con gimnasio el m² cuesta 21,2 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/prima-gimnasio-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/prima-gimnasio-alquiler-asuncion-paraguay> |
 | [Alquiler en Asunción (Paraguay): con piscina el m² cuesta 21,1 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-paraguay-e38a3/prima-piscina-alquiler-asuncion-paraguay.html) | <https://www.aptologia.com/estudios/prima-piscina-alquiler-asuncion-paraguay> |
